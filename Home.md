@@ -33,17 +33,25 @@ CSV/PDF 导出
 
 #### PortfolioService
 
-- PortfolioManager：组合的增删改查、目标配比与阈值配置
-- PositionTracker：持仓增删改查、成本与市值计算
-- RebalanceEngine：再平衡阈值检测与建议生成
+- PortfolioManager
+组合的增删改查、目标配比与阈值配置
+
+- PositionTracker
+持仓增删改查、成本与市值计算
+
+- RebalanceEngine
+再平衡阈值检测与建议生成
 
 
 #### MarketObserver  
 
-- dataFetcher      // 原 PricePulse：实时/历史价格抓取与存储  
-- dataStore        // 原 PricePulse 的历史数据管理  
-- analytics        // 原 FundAnalytics：均值、极值、盈亏预估、涨幅预警  
-- queryService     // 对外提供价格与分析结果的查询接口  
+- PricePulse
+dataFetcher, 实时/历史价格抓取与存储  
+dataStore, 历史数据管理  
+
+- analytics
+均值、极值、盈亏预估、涨幅预警  
+  
 - AssetCatalog
 资产品种管理（symbol、name、type）
 分类标签与元数据（行业、地域、目标价、定投策略）
