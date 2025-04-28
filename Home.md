@@ -33,7 +33,8 @@ CSV/PDF 导出
 
 #### PortfolioService
 
-- PortfolioManager
+- [[PortfolioManager]]
+
 组合的增删改查、目标配比与阈值配置
 
 - [[PositionTracker]]
