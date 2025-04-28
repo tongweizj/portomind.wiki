@@ -37,7 +37,8 @@ CSV/PDF 导出
 组合的增删改查、目标配比与阈值配置
 
 - [[PositionTracker]]
-持仓增删改查、成本与市值计算
+
+持仓情况分析
 
 - RebalanceEngine
 再平衡阈值检测与建议生成
