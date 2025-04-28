@@ -4,22 +4,47 @@ Welcome to the portomind wiki!
 
 基于当前项目功能拆分出的功能模块：
 
-- 基础业务
+#### Dashboard
 
-模块名 (Module) | 职责概述 | 包含功能
--- | -- | --
-DashboardView | 仪表盘数据汇总 | 统计指标计算接口；首页汇总数据
-UserAuth | 用户认证与权限管理 | 注册／登录／JWT 验证；鉴权中间件
-AlertCenter | 再平衡与异常警示 | 警示生成（Alert 表）；通知调度（站内／邮件／推送）
-TransactionFlow | 交易记录流水控制 | 新增／编辑／删除交易；分页／筛选查询
-PricePulse | 市场行情与报价抓取 | 定时拉取最新价格；持久化到 Price 表；价格更新触发事件
-LogCollector | 全局日志采集与管理 | HTTP 请求日志；业务操作日志；Error/Exception 捕获；切割归档
-ReportGenerator | 数据导出与报表 | 导出 CSV/PDF 报告；组合配比趋势图数据接口
+前端 Dashboard 页面展示
 
-- 核心业务
+- DashboardView 
+仪表盘数据汇总
+统计指标计算接口；首页汇总数据
 
-模块名 (Module) | 职责概述 | 包含功能
--- | -- | --
-PortfolioService | 投资组合的创建、修改与配置 | 
-FundAnalytics
+- UserAuth
+用户认证与权限管理
+注册／登录／JWT 验证；鉴权中间件
+
+- LogCollector
+全局日志采集与管理 | HTTP 请求日志；业务操作日志；Error/Exception 捕获；切割归档
+
+- ReportGenerator
+CSV/PDF 导出
+配比趋势与统计报表接口
+
+- AlertCenter
+再平衡与预警消息生成
+通知调度（站内／邮件／推送）
+
+- TransactionFlow
+交易记录的新增/编辑/删除、分页与筛选
+
+
+#### PortfolioService
+
+- PortfolioManager：组合的增删改查、目标配比与阈值配置
+- PositionTracker：持仓增删改查、成本与市值计算
+- RebalanceEngine：再平衡阈值检测与建议生成
+
+
+#### MarketObserver  
+
+- dataFetcher      // 原 PricePulse：实时/历史价格抓取与存储  
+- dataStore        // 原 PricePulse 的历史数据管理  
+- analytics        // 原 FundAnalytics：均值、极值、盈亏预估、涨幅预警  
+- queryService     // 对外提供价格与分析结果的查询接口  
+- AssetCatalog
+资产品种管理（symbol、name、type）
+分类标签与元数据（行业、地域、目标价、定投策略）
 
