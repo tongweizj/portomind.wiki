@@ -20,10 +20,6 @@
 再平衡阈值检测与建议生成
 
 
-## MarketObserver  
-
-- PricePulse
-
  
 
 
