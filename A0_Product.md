@@ -24,7 +24,6 @@
 
 - PricePulse
 
-dataFetcher, 实时/历史价格抓取与存储  
-dataStore, 历史数据管理  
+ 
 
 
