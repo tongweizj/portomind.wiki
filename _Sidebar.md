@@ -1,4 +1,4 @@
-[[A0_Product|产品]]
+[[A0_Product]]
 - [[A5_Dashboard]]
 - [[A1_Portfolio]]
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
