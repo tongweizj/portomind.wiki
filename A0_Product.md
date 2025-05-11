@@ -10,7 +10,7 @@
 - [[A1_Portfolio]]
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
-- [[资产]]
+- [[A2_PricePulse]]
   - [[A2C_资产分析]]
 
 - 交易建议
