@@ -5,17 +5,17 @@
 - [[A5_Dashboard]]
 前端 Dashboard 页面展示
 
-
-
 - [[A1_Portfolio]]
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
+
 - [[A2_Asset]]
   - [[A2A_资产属性]]
   - [[A2B_价格采集]]
   - [[A2C_资产分析]]
 
-- 交易建议
+- [交易]
+  - 交易建议
   - RebalanceEngine
 再平衡阈值检测与建议生成
 
