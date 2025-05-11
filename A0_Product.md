@@ -2,9 +2,6 @@
 
 基于当前项目功能拆分出的功能模块：
 
-- [[A5_Dashboard]]
-前端 Dashboard 页面展示
-
 - [[A1_Portfolio]]
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
@@ -18,6 +15,10 @@
   - 交易建议
   - RebalanceEngine
 再平衡阈值检测与建议生成
+
+
+- [[A5_Dashboard]]
+前端 Dashboard 页面展示
 
 
  
