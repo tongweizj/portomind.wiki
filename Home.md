@@ -4,6 +4,6 @@ Welcome to the portomind wiki!
 
 - [[A0_Product]] 产品说明
 - [[B0_Plan]] 开发计划
-- [[C0_技术文档]]
+- [开发文档](https://github.com/tongweizj/portomind/wiki/C0_devDoc)
 - [[D0_Market]] 市场笔记
 
