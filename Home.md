@@ -4,7 +4,7 @@ Welcome to the portomind wiki!
 
 - [[A0_Product]] 产品说明
 - [[B0_Plan]] 开发计划
-- 技术文档
+- [[C0_技术文档]]
 - [[D0_Market]] 市场笔记
 
 
