@@ -15,7 +15,7 @@
 再平衡阈值检测与建议生成
 
 - 市场数据抓取 MarketData
-- 警和交易建议 AlertCenter
+
 
 - [[A5_Dashboard]]
 前端 Dashboard 页面展示
@@ -27,6 +27,8 @@
   - [[A2A_资产属性]]
   - [[A2B_价格采集]]
   - [[A2C_资产分析]]
- 
 
+## AlertCenter
+- 警和交易建议 AlertCenter
+- [[A6B_chatbot]]
 
