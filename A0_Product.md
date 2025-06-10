@@ -7,10 +7,7 @@
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
 
-- [资产](https://github.com/tongweizj/portomind/wiki/A2_Asset)
-  - [[A2A_资产属性]]
-  - [[A2B_价格采集]]
-  - [[A2C_资产分析]]
+
 
 - [交易](https://github.com/tongweizj/portomind/wiki/A3_Transactions)
   - 交易建议
@@ -24,6 +21,12 @@
 前端 Dashboard 页面展示
 
 
+## 资产模块
+
+- [资产](https://github.com/tongweizj/portomind/wiki/A2_Asset)
+  - [[A2A_资产属性]]
+  - [[A2B_价格采集]]
+  - [[A2C_资产分析]]
  
 
 
