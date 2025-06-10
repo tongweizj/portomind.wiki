@@ -2,6 +2,7 @@
 
 基于当前项目功能拆分出的功能模块：
 
+- Dashboard
 - [组合](https://github.com/tongweizj/portomind/wiki/A1_Portfolio)
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
@@ -16,6 +17,8 @@
   - RebalanceEngine
 再平衡阈值检测与建议生成
 
+- 市场数据抓取 MarketData
+- 警和交易建议 AlertCenter
 
 - [[A5_Dashboard]]
 前端 Dashboard 页面展示
