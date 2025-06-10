@@ -7,14 +7,3 @@ Welcome to the portomind wiki!
 - [[C0_技术文档]]
 - [[D0_Market]] 市场笔记
 
-
-### 技术栈
-
-- crawler
-	- nodejs
-- api
-	- express
-- web
-	- nodejs react
-- DB
-	- mongodb
