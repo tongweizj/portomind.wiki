@@ -1,20 +1,20 @@
-# 产品模块
+# 产品文档
 
 基于当前项目功能拆分出的功能模块：
 
-
+## 组合
 - [组合](https://github.com/tongweizj/portomind/wiki/A1_Portfolio)
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
 
-
+## 交易
 
 - [交易](https://github.com/tongweizj/portomind/wiki/A3_Transactions)
   - 交易建议
   - RebalanceEngine
 再平衡阈值检测与建议生成
 
-- 市场数据抓取 MarketData
+
 
 
 - [[A5_Dashboard]]
@@ -25,7 +25,7 @@
 
 - [资产](https://github.com/tongweizj/portomind/wiki/A2_Asset)
   - [[A2A_资产属性]]
-  - [[A2B_价格采集]]
+  - [[A2B_价格采集]]市场数据抓取 MarketData
   - [[A2C_资产分析]]
 
 ## AlertCenter
