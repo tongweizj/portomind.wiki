@@ -2,6 +2,12 @@
 
 基于当前项目功能拆分出的功能模块：
 
+## Dashboard
+
+- [[A5_Dashboard]]
+前端 Dashboard 页面展示
+
+
 ## 组合
 - [组合](https://github.com/tongweizj/portomind/wiki/A1_Portfolio)
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
@@ -17,8 +23,7 @@
 
 
 
-- [[A5_Dashboard]]
-前端 Dashboard 页面展示
+
 
 
 ## 资产模块
