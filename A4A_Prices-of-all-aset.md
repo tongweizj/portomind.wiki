@@ -83,3 +83,14 @@ GET /api/prices?date=2025-06-24
 
 - 该接口返回所有活跃资产在指定日期的价格数据
 - 后续可以扩展支持更多筛选条件（如 <code>symbol</code>、<code>market</code>、<code>currency</code> 等）。
+
+
+### ✅ 测试用例建议
+
+    /api/prices → 获取今天的数据
+
+    /api/prices?date=2025-06-26 → 获取指定日数据
+
+    /api/prices?date=2025/06/26 → 应返回格式错误
+
+    /api/prices?date=2100-01-01 → 应返回空数组（无数据）
