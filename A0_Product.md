@@ -9,9 +9,24 @@
 
 
 ## 组合
-- [组合](https://github.com/tongweizj/portomind/wiki/A1_Portfolio)
+[组合](https://github.com/tongweizj/portomind/wiki/A1_Portfolio)
+
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PositionTracker]] 持仓情况分析
+  - Lazy Portfolio Rebalancer 输入当前比例与目标比例，给出买卖建议
+  - Portfolio Visualizer（支持历史模拟和再平衡策略测试）
+  - Rebalance reminder（定期或偏离阈值触发的再平衡通知）
+
+
+市值计算 | 自定义脚本 / 财务软件
+
+- 风险分析
+夏普比率 / 最大回撤分析
+
+- 策略调整
+自动再平衡逻辑
+
+- 通知提醒
 
 ## 交易
 
