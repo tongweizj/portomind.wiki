@@ -14,7 +14,7 @@
   - [[A1A_PortfolioManager]] 组合的增删改查、目标配比与阈值配置
   - [[A1B_PortfolioTracker]] 组合跟踪器
     - [[A1B1_PositionTracker]] 持仓情况分析
-  - Lazy Portfolio Rebalancer 输入当前比例与目标比例，给出买卖建议
+  - [[A1C_PortfolioRebalancer]] 输入当前比例与目标比例，给出买卖建议
   - Portfolio Visualizer（支持历史模拟和再平衡策略测试）
   - Rebalance reminder（定期或偏离阈值触发的再平衡通知）
 
@@ -24,8 +24,6 @@
 - 风险分析
 夏普比率 / 最大回撤分析
 
-- 策略调整
-自动再平衡逻辑
 
 - 通知提醒
 
