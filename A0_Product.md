@@ -15,10 +15,7 @@
   - [[A1B_PortfolioTracker]] 组合跟踪器
     - [[A1B1_PositionTracker]] 持仓情况分析
   - [[A1C_PortfolioRebalancer]] 输入当前比例与目标比例，给出买卖建议
-  - 风险分析, 夏普比率 / 最大回撤分析
-  - 通知提醒
-  - [[A1D_Rebalance reminder]]（定期或偏离阈值触发的再平衡通知）
-  - Portfolio Visualizer（支持历史模拟和再平衡策略测试）
+  - [[A1D_PortfolioTools]]风险分析, 夏普比率 / 最大回撤分析
   - [[A6C_组合相关通知]]
 ## 交易
 
